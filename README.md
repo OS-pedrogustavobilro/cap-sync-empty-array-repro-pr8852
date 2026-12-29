@@ -1,5 +1,7 @@
 # cap sync crash on an empty `<array/>` in Info.plist
 
+> :warning:  :robot:  built with the help of Claude
+
 Capacitor CLI 9.2.0, iOS.
 
 ## Reproduce
