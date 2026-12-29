@@ -1,0 +1,13 @@
+{
+  "name": "cap-sync-empty-array-repro",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@capacitor/core": "9.2.0",
+    "@capacitor/ios": "9.2.0",
+    "cordova-plugin-empty-array": "file:./cordova-plugin-empty-array"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.0"
+  }
+}

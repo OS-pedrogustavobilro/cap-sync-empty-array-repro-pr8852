@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# ios/ is committed on purpose: ios/App/App/Info.plist holds the empty array that
+# triggers the crash. Its build output and generated files are ignored by ios/.gitignore.

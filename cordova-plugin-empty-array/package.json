@@ -1,0 +1,5 @@
+{
+  "name": "cordova-plugin-empty-array",
+  "version": "1.0.0",
+  "cordova": { "id": "cordova-plugin-empty-array", "platforms": ["ios"] }
+}

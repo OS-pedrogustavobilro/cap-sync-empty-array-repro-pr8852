@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://apache.org/cordova/ns/plugins/1.0" id="cordova-plugin-empty-array" version="1.0.0">
+  <name>EmptyArray</name>
+  <platform name="ios">
+    <config-file target="*-Info.plist" parent="ReproList">
+      <array>REPRO_LIST</array>
+    </config-file>
+  </platform>
+</plugin>
